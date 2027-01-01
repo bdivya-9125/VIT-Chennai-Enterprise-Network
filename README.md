@@ -2,7 +2,11 @@
 
 A Cisco Packet Tracer enterprise LAN simulation demonstrating department-based VLAN segmentation, inter-VLAN routing, centralized network services, and access-control policies.
 
-> **Project status:** The topology, network services, ACL policies, and validation tests were completed in Cisco Packet Tracer. Add the editable Packet Tracer `.pkt` file and final screenshots under the folders shown below so others can download and reproduce the simulation.
+## Network topology
+
+![VIT Chennai Enterprise Network topology](screenshots/network-topology.jpg)
+
+**Editable Packet Tracer simulation:** [Download the .pkt file](packet-tracer/VIT_Chennai_Enterprise_Network.pkt)
 
 ## Overview
 
@@ -107,17 +111,17 @@ Some initial ping attempts showed a single timeout followed by successful replie
 │   ├── acl-policy.md
 │   └── implementation-and-testing.md
 ├── screenshots/
-│   └── topology.png
+│   ├── README.md
+│   └── network-topology.jpg
 └── packet-tracer/
+    ├── README.md
     └── VIT_Chennai_Enterprise_Network.pkt
 ```
-
-The Packet Tracer file and screenshot should be added to their folders to make this repository fully reproducible.
 
 ## Open the simulation
 
 1. Install Cisco Packet Tracer.
-2. Download `packet-tracer/VIT_Chennai_Enterprise_Network.pkt` after it is added.
+2. Download [VIT_Chennai_Enterprise_Network.pkt](packet-tracer/VIT_Chennai_Enterprise_Network.pkt).
 3. Open the file in Packet Tracer and inspect the topology and device configurations.
 
 ## Future improvements
@@ -125,7 +129,7 @@ The Packet Tracer file and screenshot should be added to their folders to make t
 - Use service-specific ACLs and least-privilege rules rather than broad subnet-level policies.
 - Replace FTP with a secure file-transfer protocol in a real deployment.
 - Add switch management security, port security, redundancy, and monitoring.
-- Include screenshots of the final topology and service tests.
+- Include additional screenshots of service tests and device configurations.
 
 ## Disclaimer
 
