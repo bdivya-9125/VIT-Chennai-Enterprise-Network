@@ -1,4 +1,4 @@
-# Packet Tracer simulation
+# Enterprise Network Simulation
 
 The latest editable Cisco Packet Tracer project is stored here:
 
