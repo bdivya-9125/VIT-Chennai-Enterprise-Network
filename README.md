@@ -8,7 +8,7 @@ A Cisco Packet Tracer enterprise LAN simulation demonstrating department-based V
 
 **Editable Packet Tracer simulation:** [Download the .pkt file](packet-tracer/VIT_Chennai_Enterprise_Network.pkt)
 
-> The topology image and Packet Tracer file currently in this repository may represent an earlier project revision. Upload the latest locally saved simulation to replace the older .pkt file.
+The repository includes the latest uploaded Packet Tracer simulation at `packet-tracer/VIT_Chennai_Enterprise_Network.pkt`.
 
 ## Overview
 
