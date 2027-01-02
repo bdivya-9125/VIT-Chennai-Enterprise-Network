@@ -1,5 +1,7 @@
 # Packet Tracer simulation
 
-Place the editable Cisco Packet Tracer file here as `VIT_Chennai_Enterprise_Network.pkt`.
+The latest editable Cisco Packet Tracer project is stored here:
 
-The `.pkt` file must be uploaded from the project owner's computer or attached in the ChatGPT conversation before it can be added by an available upload route.
+- `VIT_Chennai_Enterprise_Network.pkt`
+
+Open the file in Cisco Packet Tracer to inspect the enterprise topology, VLAN segmentation, router-on-a-stick routing, centralized services, ACL policies, switch hardening, SSH administration, Syslog forwarding, and SNMP configuration demonstrated in this repository.
