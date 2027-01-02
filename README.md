@@ -1,10 +1,10 @@
-# VIT Chennai Enterprise Network
+# Enterprise Network Design, Security & Validation
 
 A Cisco Packet Tracer enterprise LAN simulation demonstrating department-based VLAN segmentation, router-on-a-stick inter-VLAN routing, centralized network services, department access-control policies, switch hardening, secure remote administration, and network monitoring.
 
 ## Network topology
 
-![VIT Chennai Enterprise Network topology](screenshots/network-topology.jpg)
+![Enterprise network topology](screenshots/network-topology.jpg)
 
 **Editable Packet Tracer simulation:** [Download the .pkt file](packet-tracer/VIT_Chennai_Enterprise_Network.pkt)
 
