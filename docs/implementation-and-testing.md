@@ -88,4 +88,4 @@ SNMP checks from PC12 Desktop → MIB Browser:
 - Device system name: 1.3.6.1.2.1.1.5.0
 - Device uptime: 1.3.6.1.2.1.1.3.0
 
-Place the latest Packet Tracer simulation in packet-tracer/VIT_Chennai_Enterprise_Network.pkt and final evidence screenshots in screenshots/.
+Place the latest Packet Tracer simulation in packet-tracer/Enterprise_Network_Design_Security.pkt and final evidence screenshots in screenshots/.
