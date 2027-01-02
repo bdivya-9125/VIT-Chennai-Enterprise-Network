@@ -6,9 +6,9 @@ A Cisco Packet Tracer enterprise LAN simulation demonstrating department-based V
 
 ![Enterprise network topology](screenshots/network-topology.jpg)
 
-**Editable Packet Tracer simulation:** [Download the .pkt file](packet-tracer/VIT_Chennai_Enterprise_Network.pkt)
+**Editable Packet Tracer simulation:** [Download the .pkt file](packet-tracer/Enterprise_Network_Design_Security.pkt)
 
-The repository includes the latest uploaded Packet Tracer simulation at `packet-tracer/VIT_Chennai_Enterprise_Network.pkt`.
+The repository includes the latest uploaded Packet Tracer simulation at `packet-tracer/Enterprise_Network_Design_Security.pkt`.
 
 ## Overview
 
@@ -149,13 +149,13 @@ Some initial ping attempts during the lab showed a first-packet timeout followed
 │   └── network-topology.jpg
 └── packet-tracer/
     ├── README.md
-    └── VIT_Chennai_Enterprise_Network.pkt
+    └── Enterprise_Network_Design_Security.pkt
 ```
 
 ## Open the simulation
 
 1. Install Cisco Packet Tracer.
-2. Download VIT_Chennai_Enterprise_Network.pkt from the packet-tracer folder.
+2. Download Enterprise_Network_Design_Security.pkt from the packet-tracer folder.
 3. Open the file in Packet Tracer and inspect the topology and device configurations.
 
 ## Potential future improvements
